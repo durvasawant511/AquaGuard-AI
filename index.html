@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AquaGuard AI helps people report water quality concerns and learn water-safety basics inspired by UN Sustainable Development Goal 6. Reports stay in this browser. The assistant is a demonstration, not a water test.">
+  <meta name="theme-color" content="#08304a">
+  <title>AquaGuard AI · Clean Water and Sanitation</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#home" data-view="home">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+          <path fill="#b9e6f8" d="M24 3.5C24 3.5 8.5 20.2 8.5 30.2a15.5 15.5 0 0031 0C39.5 20.2 24 3.5 24 3.5z"/>
+          <path fill="#0a6ea8" d="M24 11c0 0-9.2 11.2-9.2 17.6a9.2 9.2 0 0018.4 0C33.2 22.2 24 11 24 11z"/>
+          <path d="M19.5 29.5c1.4 2.8 4.2 4.4 7.2 4.2" fill="none" stroke="#e9f7fd" stroke-width="2.2" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">AquaGuard AI</span>
+          <span class="brand-tag">SDG 6 · Clean water</span>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="visually-hidden">Open menu</span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav id="site-nav" class="nav" aria-label="Primary">
+        <a class="nav-link" href="#home" data-view="home">Home</a>
+        <a class="nav-link" href="#report" data-view="report">Report Issue</a>
+        <a class="nav-link" href="#assistant" data-view="assistant">AI Assistant</a>
+        <a class="nav-link" href="#safety" data-view="safety">Water Safety</a>
+        <a class="nav-link" href="#dashboard" data-view="dashboard">Dashboard</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="home" class="view" aria-labelledby="home-title">
+      <div class="hero">
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Inspired by Sustainable Development Goal 6</p>
+            <h1 id="home-title">Clean water starts with clear reporting and practical knowledge.</h1>
+            <p class="lede">AquaGuard AI helps you record a water-quality concern and review everyday water-safety guidance. Reports stay on this device. Nothing here tests your water or sends a notice to a utility.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#report" data-view="report">Report an issue</a>
+              <a class="btn btn-secondary" href="#assistant" data-view="assistant">Ask the assistant</a>
+            </div>
+          </div>
+          <aside class="hero-panel" aria-label="Reports saved in this browser">
+            <p class="panel-kicker">On this device</p>
+            <p class="hero-stat"><span id="home-count">0</span></p>
+            <p class="panel-caption">reports saved in this browser</p>
+            <ul id="home-latest" class="mini-list"></ul>
+            <a class="btn btn-secondary btn-block" href="#dashboard" data-view="dashboard">Open dashboard</a>
+          </aside>
+        </div>
+        <svg class="wave" viewBox="0 0 1440 72" preserveAspectRatio="none" aria-hidden="true">
+          <path fill="#f4fafc" d="M0 36c180 32 300-32 480-20s300 48 480 20 300-40 480-16v52H0V36z"/>
+        </svg>
+      </div>
+
+      <div class="wrap">
+        <ol class="steps">
+          <li>
+            <span class="step-num">1</span>
+            <h2>Notice</h2>
+            <p>Color, taste, odor, a leak, a dry source, or sanitation trouble near water are all worth writing down.</p>
+          </li>
+          <li>
+            <span class="step-num">2</span>
+            <h2>Record</h2>
+            <p>Save a report with a place, an issue type, and a short description. It remains in local storage on this browser.</p>
+          </li>
+          <li>
+            <span class="step-num">3</span>
+            <h2>Learn</h2>
+            <p>Read safety tips or ask the demonstration guide. It shares education only and cannot call water safe to drink.</p>
+          </li>
+        </ol>
+
+        <div class="section-head">
+          <h2>What you can do here</h2>
+          <p>Four tools, one purpose: support cleaner, safer water habits in the spirit of Goal 6.</p>
+        </div>
+        <div class="card-grid">
+          <a class="card card-link" href="#report" data-view="report">
+            <h3>Report Issue</h3>
+            <p>Log a concern with a location, issue type, severity, and description. You will see a confirmation when it is saved.</p>
+            <span class="card-go">Open the form</span>
+          </a>
+          <a class="card card-link" href="#assistant" data-view="assistant">
+            <h3>AI Assistant</h3>
+            <p>Ask water-safety questions. Replies come from a built-in demonstration guide, not a live model or a laboratory.</p>
+            <span class="card-go">Ask a question</span>
+          </a>
+          <a class="card card-link" href="#safety" data-view="safety">
+            <h3>Water Safety</h3>
+            <p>Review practical tips on notices, household treatment, storage, sanitation, and what a visual check cannot prove.</p>
+            <span class="card-go">Read the tips</span>
+          </a>
+          <a class="card card-link" href="#dashboard" data-view="dashboard">
+            <h3>Dashboard</h3>
+            <p>Review sample reports and the ones you add. Filter them, remove one, or clear the list on this device.</p>
+            <span class="card-go">View reports</span>
+          </a>
+        </div>
+
+        <section class="sdg-band" aria-labelledby="sdg-title">
+          <div>
+            <p class="eyebrow eyebrow-dark">Goal 6</p>
+            <h2 id="sdg-title">Clean water and sanitation for everyone</h2>
+          </div>
+          <p>Sustainable Development Goal 6 calls for universal access to safe drinking water, sanitation, and hygiene, and for better care of water resources. AquaGuard AI is an independent educational demonstration inspired by that goal. It is not a United Nations service, a water utility, or a medical provider.</p>
+        </section>
+      </div>
+    </section>
+
+    <section id="report" class="view" hidden aria-labelledby="report-title">
+      <div class="wrap narrow">
+        <p class="eyebrow eyebrow-dark">Report Issue</p>
+        <h1 id="report-title">Record a water concern</h1>
+        <p class="lede lede-dark">Describe what you noticed. This demonstration stores the report in your browser only. It does not notify a utility, a laboratory, or emergency services.</p>
+
+        <div id="report-success" class="banner banner-success" role="status" hidden>
+          <h2>Report saved on this device</h2>
+          <p id="report-success-text"></p>
+          <a class="btn btn-primary" href="#dashboard" data-view="dashboard">View it on the dashboard</a>
+        </div>
+
+        <form id="report-form" class="form-card" novalidate>
+          <div class="field">
+            <label for="location">Location</label>
+            <input id="location" name="location" type="text" maxlength="120" autocomplete="off" aria-required="true" aria-describedby="location-help location-error" placeholder="Neighborhood, landmark, or address">
+            <p id="location-help" class="help">Use a place you are comfortable storing on this device. It is not uploaded.</p>
+            <p id="location-error" class="field-error" hidden></p>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="issue-type">Issue type</label>
+              <select id="issue-type" name="issueType" aria-required="true" aria-describedby="issue-type-error">
+                <option value="">Choose an issue type</option>
+                <option>Discolored or cloudy water</option>
+                <option>Unusual taste or odor</option>
+                <option>Suspected contamination</option>
+                <option>Algae or surface scum</option>
+                <option>Leak or burst pipe</option>
+                <option>Low or no water pressure</option>
+                <option>Dry source or shortage</option>
+                <option>Sanitation concern near water</option>
+                <option>Other</option>
+              </select>
+              <p id="issue-type-error" class="field-error" hidden></p>
+            </div>
+            <div class="field">
+              <label for="severity">How serious it looks</label>
+              <select id="severity" name="severity" aria-required="true" aria-describedby="severity-help severity-error">
+                <option value="">Choose a level</option>
+                <option>Low</option>
+                <option>Moderate</option>
+                <option>High</option>
+              </select>
+              <p id="severity-help" class="help">High means it looks urgent to you. Saving it here still does not contact emergency services.</p>
+              <p id="severity-error" class="field-error" hidden></p>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="observed-on">Date noticed <span class="optional">optional</span></label>
+            <input id="observed-on" name="observedOn" type="date" aria-describedby="observed-error">
+            <p id="observed-error" class="field-error" hidden></p>
+          </div>
+
+          <div class="field">
+            <label for="description">Description</label>
+            <textarea id="description" name="description" rows="6" maxlength="1000" aria-required="true" aria-describedby="description-help description-error" placeholder="What changed, who is affected, and what you can see or smell"></textarea>
+            <div class="field-meta">
+              <p id="description-help" class="help">At least 20 characters. Avoid medical details and account numbers.</p>
+              <p id="description-count" class="help" aria-live="polite">0 / 1000</p>
+            </div>
+            <p id="description-error" class="field-error" hidden></p>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">Save report</button>
+            <button class="btn btn-secondary" type="reset" id="report-reset">Clear form</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section id="assistant" class="view" hidden aria-labelledby="assistant-title">
+      <div class="wrap assistant-layout">
+        <div>
+          <p class="eyebrow eyebrow-dark">AI Assistant</p>
+          <h1 id="assistant-title">Water safety questions</h1>
+          <p class="lede lede-dark">This assistant is a <strong>demonstration</strong>. It matches your question to written educational answers stored in the page. It is not a live AI model, it does not make predictions, and it does not analyze a sample.</p>
+          <div class="callout" role="note">
+            <h2>It cannot certify drinking water as safe</h2>
+            <p>AquaGuard AI cannot tell you that tap, well, tank, or bottled water is safe to drink. It cannot replace a certified laboratory, a utility notice, or care from a health professional. If people are seriously ill or you suspect an emergency, contact local emergency or health services.</p>
+          </div>
+          <h2 class="side-title">Try a question</h2>
+          <div class="chips" id="suggestion-chips">
+            <button type="button" data-ask="Can you tell me if my tap water is safe to drink?">Is my water safe?</button>
+            <button type="button" data-ask="How does boiling water work as household treatment?">Boiling water</button>
+            <button type="button" data-ask="What does cloudy water mean?">Cloudy water</button>
+            <button type="button" data-ask="How should I store drinking water?">Storing water</button>
+            <button type="button" data-ask="What should I do about floodwater?">After a flood</button>
+            <button type="button" data-ask="What is Sustainable Development Goal 6?">What is SDG 6?</button>
+          </div>
+        </div>
+
+        <div class="chat-shell">
+          <div class="chat-bar">
+            <p>Demonstration guide</p>
+            <button type="button" class="btn btn-text" id="chat-clear">New conversation</button>
+          </div>
+          <div id="chat-log" class="chat-log" role="log" aria-live="polite" aria-relevant="additions"></div>
+          <form id="chat-form" class="composer">
+            <label class="visually-hidden" for="chat-input">Your question</label>
+            <input id="chat-input" type="text" maxlength="240" placeholder="Ask about water safety" autocomplete="off">
+            <button class="btn btn-primary" type="submit" id="chat-send">Send</button>
+          </form>
+          <p id="chat-hint" class="help chat-hint" hidden>Type a question first.</p>
+          <p class="demo-foot">Replies are labeled demonstrations. They are selected from a fixed educational guide, not generated by a paid or live AI service.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="safety" class="view" hidden aria-labelledby="safety-title">
+      <div class="wrap">
+        <p class="eyebrow eyebrow-dark">Water Safety</p>
+        <h1 id="safety-title">Practical habits that protect water and health</h1>
+        <p class="lede lede-dark">These tips are general public-health education. Follow a current notice from your water utility or health authority when you have one. Looking at water, smelling it, or reading this page cannot prove it is safe to drink.</p>
+        <div class="tip-grid">
+          <article class="tip">
+            <h2>Follow the official notice first</h2>
+            <p>A boil-water notice, do-not-drink notice, or outage alert overrides household guesswork. Check the utility or local health department before changing how you use a supply. This website cannot see those notices for your address.</p>
+            <button type="button" class="btn btn-secondary" data-ask="What should I do if there is a boil-water notice?">Ask about notices</button>
+          </article>
+          <article class="tip">
+            <h2>Treatment depends on the problem</h2>
+            <p>Boiling can kill many germs when it is done as your health authority describes. It does not remove salt, many chemicals, or heavy metals. A filter only helps with what it is certified to reduce. Use official household-treatment guidance rather than an improvised recipe.</p>
+            <button type="button" class="btn btn-secondary" data-ask="How does boiling water work as household treatment?">Ask about boiling</button>
+          </article>
+          <article class="tip">
+            <h2>Store treated water cleanly</h2>
+            <p>Use a food-safe container with a cover. Pour or tap water out instead of dipping a cup or hands. Keep containers off the floor, away from chemicals and fuel, and use older stored water first. Wash containers before refilling them.</p>
+            <button type="button" class="btn btn-secondary" data-ask="How should I store drinking water?">Ask about storage</button>
+          </article>
+          <article class="tip">
+            <h2>Sanitation protects the source</h2>
+            <p>Goal 6 includes toilets and hygiene, not only taps. Keep human and animal waste away from wells, springs, and storage. Wash hands with soap and water at key times, especially after the toilet and before preparing food.</p>
+            <button type="button" class="btn btn-secondary" data-ask="How do handwashing and sanitation protect water?">Ask about hygiene</button>
+          </article>
+          <article class="tip">
+            <h2>Some hazards leave no clue</h2>
+            <p>Lead and many other chemicals have no taste, color, or smell. Clear water can still carry germs. A certified laboratory test, arranged locally, is the way to measure a specific supply. AquaGuard AI does not perform or interpret tests.</p>
+            <button type="button" class="btn btn-secondary" data-ask="Can I see or taste lead in water?">Ask about invisible risks</button>
+          </article>
+          <article class="tip">
+            <h2>Write down what changed</h2>
+            <p>A useful report names the place, when you noticed the change, who uses the water, and what looks, smells, or tastes different. That record helps you talk with a utility or community group. In this demo, the record stays in your browser.</p>
+            <a class="btn btn-secondary" href="#report" data-view="report">Report an issue</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="dashboard" class="view" hidden aria-labelledby="dashboard-title">
+      <div class="wrap">
+        <p class="eyebrow eyebrow-dark">Dashboard</p>
+        <h1 id="dashboard-title">Reports on this device</h1>
+        <p class="lede lede-dark">Sample reports are included so you can see how the dashboard works. Reports you save are stored with them in local storage. Clearing site data in the browser removes them.</p>
+
+        <div class="summary" id="dash-summary" aria-live="polite"></div>
+
+        <div class="dash-toolbar">
+          <div class="filters" id="filters" role="group" aria-label="Filter by issue type"></div>
+          <div class="dash-actions">
+            <button type="button" class="btn btn-secondary" id="restore-samples">Restore sample reports</button>
+            <button type="button" class="btn btn-danger" id="clear-reports">Clear all reports</button>
+          </div>
+        </div>
+
+        <div id="report-list" class="report-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <p class="brand-name">AquaGuard AI</p>
+        <p>An independent educational demonstration inspired by UN Sustainable Development Goal 6: Clean Water and Sanitation. Not affiliated with the United Nations, and not a substitute for a utility, laboratory, or clinician.</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="#home" data-view="home">Home</a>
+        <a href="#report" data-view="report">Report Issue</a>
+        <a href="#assistant" data-view="assistant">AI Assistant</a>
+        <a href="#safety" data-view="safety">Water Safety</a>
+        <a href="#dashboard" data-view="dashboard">Dashboard</a>
+      </nav>
+    </div>
+  </footer>
+
+  <noscript>
+    <p class="noscript">AquaGuard AI needs JavaScript to save reports, run the demonstration assistant, and show the dashboard.</p>
+  </noscript>
+</body>
+</html>
